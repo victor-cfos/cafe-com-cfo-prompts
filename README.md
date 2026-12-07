@@ -25,6 +25,7 @@ AAAA-MM-DD_edicao-NN/
 | #5 | 19/11/2026 | O advogado do diabo do business case de IA | [prompt.md](2026-11-19_edicao-05/prompt.md) |
 | #6 | 26/11/2026 | A alçada do agente em uma página | [prompt.md](2026-11-26_edicao-06/prompt.md) |
 | #10 | 24/12/2026 | A triagem do pedido de pagamento fora do padrão | [prompt.md](2026-12-24_edicao-10/prompt.md) |
+| #11 | 31/12/2026 | O mapa de habilidades de IA do time e o destino das horas liberadas | [prompt.md](2026-12-31_edicao-11/prompt.md) |
 
 ## Como usar um prompt
 
