@@ -24,6 +24,9 @@ AAAA-MM-DD_edicao-NN/
 | #4 | 12/11/2026 | O raio-x do cadastro antes da CBS | [prompt.md](2026-11-12_edicao-04/prompt.md) |
 | #5 | 19/11/2026 | O advogado do diabo do business case de IA | [prompt.md](2026-11-19_edicao-05/prompt.md) |
 | #6 | 26/11/2026 | A alçada do agente em uma página | [prompt.md](2026-11-26_edicao-06/prompt.md) |
+| #7 | 03/12/2026 | O teste do resumo do conselheiro | [prompt.md](2026-12-03_edicao-07/prompt.md) |
+| #8 | 10/12/2026 | A ponte da conta de IA | [prompt.md](2026-12-10_edicao-08/prompt.md) |
+| #9 | 17/12/2026 | A conciliação que o auditor consegue refazer | [prompt.md](2026-12-17_edicao-09/prompt.md) |
 | #10 | 24/12/2026 | A triagem do pedido de pagamento fora do padrão | [prompt.md](2026-12-24_edicao-10/prompt.md) |
 | #11 | 31/12/2026 | O mapa de habilidades de IA do time e o destino das horas liberadas | [prompt.md](2026-12-31_edicao-11/prompt.md) |
 
