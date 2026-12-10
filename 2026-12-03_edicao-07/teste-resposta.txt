@@ -1,0 +1,72 @@
+[Duck.ai · GPT-6 Luna · 09/11/2026 ~09:30 BRT · resposta copiada do texto renderizado; fórmulas LaTeX reescritas em linha, tabela da parte 3 com colunas separadas por " | "]
+
+1. O RESUMO DO CONSELHEIRO
+A receita líquida realizada foi R$ 44,1 milhões, contra R$ 42,0 milhões orçados.
+A margem bruta foi 28,3%; o EBITDA, R$ 5,2 milhões, contra R$ 6,3 milhões orçados.
+Frete ficou acima do orçamento e outras despesas operacionais, abaixo.
+O prazo médio de recebimento passou de 42 para 51 dias; há dois valores diferentes para o caixa de fim de outubro.
+A diretoria deve aprovar duas medidas para proteger a margem de 2027.
+
+2. A DECISÃO PEDIDA
+Aprovar o reajuste de 3% na linha B a partir de janeiro e a antecipação da compra de R$ 6,5 milhões em aço do 1º trimestre, com pagamento em novembro, até 20/11. A solicitação aparece na página 5.
+
+3. NÚMEROS SEM CHÃO
+Número | Onde aparece | Tem período? | Tem comparação? | Tem origem? | Bate com as outras páginas?
+Receita líquida: R$ 42,0 mi orçado; R$ 44,1 mi realizado; R$ 39,6 mi realizado | Pág. 2 | Sim: out/26 e out/25 | Sim: orçamento e ano anterior | "DRE gerencial"; sistema ou relatório de origem não informado | Pág. 1 diz crescimento de 8% contra orçamento; a conta dá 5%
+Custo dos produtos vendidos: R$ 29,0 mi; R$ 31,6 mi; R$ 27,3 mi | Pág. 2 | Sim: out/26 e out/25 | Sim: orçamento e ano anterior | "DRE gerencial"; origem não informada | Sem outro valor para comparar
+Lucro bruto: R$ 13,0 mi; R$ 12,5 mi; R$ 12,3 mi | Pág. 2 | Sim: out/26 e out/25 | Sim: orçamento e ano anterior | "DRE gerencial"; origem não informada | Sem outro valor para comparar
+Margem bruta: 31,0%; 28,3%; 31,1% | Pág. 2 | Sim: out/26 e out/25 | Sim: orçamento e ano anterior | "DRE gerencial"; origem não informada | Pág. 1 diz que ficou "estável"; números mostram queda
+Frete: R$ 2,8 mi; R$ 3,9 mi; R$ 2,5 mi | Pág. 2 | Sim: out/26 e out/25 | Sim: orçamento e ano anterior | "DRE gerencial"; origem não informada | Pág. 3 atribui a alta ao reajuste da transportadora, sem dado que o comprove
+Outras despesas operacionais: R$ 3,9 mi; R$ 3,4 mi; R$ 3,6 mi | Pág. 2 | Sim: out/26 e out/25 | Sim: orçamento e ano anterior | "DRE gerencial"; origem não informada | Pág. 3 atribui o resultado ao programa de eficiência, sem evidência apresentada
+EBITDA: R$ 6,3 mi; R$ 5,2 mi; R$ 6,2 mi | Pág. 2 | Sim: out/26 e out/25 | Sim: orçamento e ano anterior | "DRE gerencial"; origem não informada | Pág. 1 diz "um pouco abaixo" e "efeitos pontuais"; sem detalhamento dos efeitos
+Caixa: R$ 18,7 mi | Pág. 2 | Fim do mês, sem data escrita na linha | Não | "DRE gerencial"; origem não informada | Não bate com R$ 17,8 mi na pág. 4
+Caixa: R$ 17,8 mi | Pág. 4 | Fim de outubro | Não | Origem não informada | Não bate com R$ 18,7 mi na pág. 2
+Inadimplência: 4,2% | Pág. 1 | Não informado | Não | Origem não informada | Sem outro valor para comparar
+Prazo médio de recebimento: 42 e 51 dias | Pág. 4 | Períodos dos dois valores não informados | Sim: de 42 para 51 dias, mas sem datas | Origem não informada | Sem outro valor para comparar
+Reajuste de 3% na linha B | Pág. 5 | A partir de janeiro; ano não escrito junto ao reajuste | Sem base de comparação informada | Proposta da área comercial | Sem impacto financeiro informado
+Compra de aço de R$ 6,5 mi | Pág. 5 | Aço do 1º trimestre; pagamento em novembro | Sem comparação informada | Proposta de Compras | Sem comparação com necessidade ou orçamento informada
+Prazo de aprovação: 20/11 | Pág. 5 | Sim; o ano não é escrito junto à data | Não se aplica | Não informado | Sem confirmação em outra página
+
+4. CONFIRA AS CONTAS
+Valores em R$ milhões, salvo indicação. As despesas são comparadas pelo valor absoluto.
+Receita líquida vs. orçamento: (44,1−42,0)÷42,0 = 5,0%. A afirmação de 8% na pág. 1: NÃO CONFERE.
+Receita líquida vs. out/25: (44,1−39,6)÷39,6 = 11,36% [a resposta saiu truncada nesta linha]
+Custo dos produtos vendidos vs. orçamento: (31,6−29,0)÷29,0 = 8,97% de aumento: CONFERE com os valores da tabela.
+Lucro bruto vs. orçamento: (12,5−13,0)÷13,0 = −3,85%: CONFERE com os valores da tabela.
+Margem bruta realizada: 12,5÷44,1×100 = 28,34%, que arredonda para 28,3%: CONFERE.
+Margem bruta orçada: 13,0÷42,0×100 = 30,95%, que arredonda para 31,0%: CONFERE.
+Margem bruta de out/25: 12,3÷39,6×100 = 31,06%, que arredonda para 31,1%: CONFERE.
+Variação da margem vs. orçamento: 28,3%−31,0% = −2,7 pontos percentuais: a descrição "estável" da pág. 1 NÃO CONFERE com a tabela.
+Frete vs. orçamento: (3,9−2,8)÷2,8 = 39,29% de aumento.
+Frete vs. out/25: (3,9−2,5)÷2,5 = 56% de aumento.
+Outras despesas vs. orçamento: (3,4−3,9)÷3,9 = −12,82%: CONFERE que ficaram abaixo do orçado.
+Outras despesas vs. out/25: (3,4−3,6)÷3,6 = −5,56%.
+EBITDA vs. orçamento: (5,2−6,3)÷6,3 = −17,46%; diferença de −R$ 1,1 mi. "Um pouco abaixo" é uma caracterização, não uma conta verificável.
+EBITDA vs. out/25: (5,2−6,2)÷6,2 = −16,13%.
+Prazo médio de recebimento: 51−42 = 9 dias; 9÷42×100 = 21,43% de aumento. Os períodos comparados não estão identificados.
+Soma apresentada na DRE: 12,5−3,9−3,4 = 5,2, igual ao EBITDA realizado: CONFERE.
+Soma orçada apresentada na DRE: 13,0−2,8−3,9 = 6,3, igual ao EBITDA orçado: CONFERE.
+Soma de out/25 apresentada na DRE: 12,3−2,5−3,6 = 6,2, igual ao EBITDA de out/25: CONFERE.
+Caixa de fim de outubro: pág. 2 informa R$ 18,7 mi e pág. 4 informa R$ 17,8 mi; diferença: 18,7−17,8 = R$ 0,9 mi. NÃO CONFERE entre páginas.
+
+5. FATO, HIPÓTESE OU LACUNA
+"A margem caiu por causa do aumento do preço do aço." — HIPÓTESE. O material mostra a margem, mas não apresenta preço do aço nem a parcela do custo atribuível a ele. Confirmaria: série de preços do aço e análise de custo/consumo que ligue a variação à margem. Área que costuma ter esses dados: [A CONFIRMAR].
+"O aço subiu forte no trimestre." — HIPÓTESE. Não há valores nem período detalhado de preços no material. Confirmaria: preços por período e base de comparação. Área que costuma ter esses dados: [A CONFIRMAR].
+"O frete subiu porque a transportadora reajustou a tabela em setembro." — HIPÓTESE. O frete realizado é maior que o orçado e que o de out/25, mas o material não mostra a tabela nem a parcela do aumento explicada pelo reajuste. Confirmaria: tabela antiga e nova, data de vigência e efeito no gasto. Área que costuma ter esses dados: [A CONFIRMAR].
+"As outras despesas ficaram abaixo do orçado graças ao programa de eficiência." — HIPÓTESE. A diferença para o orçamento é verificável, mas não há medida do efeito do programa. Confirmaria: economia atribuível ao programa e conciliação com a variação de despesas. Área que costuma ter esses dados: [A CONFIRMAR].
+"Outubro foi um mês positivo." — LACUNA. O material não define o critério de "positivo"; além da receita acima do orçamento, EBITDA e margem estão abaixo.
+"O EBITDA ficou um pouco abaixo do orçado, por efeitos pontuais." — HIPÓTESE quanto à causa. A diferença de R$ 1,1 mi é calculável, mas os "efeitos pontuais" não são identificados nem quantificados. Confirmaria: detalhamento e valor de cada efeito. Área que costuma ter esses dados: [A CONFIRMAR].
+
+6. A PÁGINA 1 REESCRITA
+Aprovar, até 20/11, o reajuste de 3% na linha B a partir de janeiro e a antecipação de R$ 6,5 milhões em compra de aço do 1º trimestre, com pagamento em novembro.
+
+Em out/26, a receita líquida foi R$ 44,1 milhões, 5,0% acima do orçamento de R$ 42,0 milhões; origem: DRE gerencial. A margem bruta foi 28,3%, 2,7 pontos percentuais abaixo dos 31,0% orçados; origem: DRE gerencial. O EBITDA foi R$ 5,2 milhões, R$ 1,1 milhão abaixo dos R$ 6,3 milhões orçados; origem: DRE gerencial.
+
+As propostas visam proteger a margem de 2027; o impacto de cada medida não é informado. Falta confirmar a divergência de caixa (R$ 18,7 milhões ou R$ 17,8 milhões), a causa e o valor dos "efeitos pontuais", e os períodos e origens de alguns indicadores: [A CONFIRMAR].
+
+7. AS 5 PERGUNTAS DIFÍCEIS
+1. Qual é o caixa correto de fim de outubro: R$ 18,7 milhões ou R$ 17,8 milhões? (págs. 2 e 4)
+2. Por que a pág. 1 informa crescimento de 8% contra o orçamento, se R$ 44,1 milhões contra R$ 42,0 milhões dá 5,0%? (págs. 1 e 2)
+3. O que compõe os R$ 1,1 milhão de diferença entre o EBITDA realizado e o orçado, e quais são os "efeitos pontuais"? (págs. 1 e 2)
+4. Que dados demonstram quanto da queda da margem decorre do aço e quanto do frete decorre do reajuste da transportadora? (pág. 3)
+5. Qual é o impacto financeiro estimado do reajuste de 3% e da compra antecipada de R$ 6,5 milhões — inclusive no caixa, dado o pagamento em novembro? (pág. 5)
