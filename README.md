@@ -29,6 +29,7 @@ AAAA-MM-DD_edicao-NN/
 | #9 | 17/12/2026 | A conciliação que o auditor consegue refazer | [prompt.md](2026-12-17_edicao-09/prompt.md) |
 | #10 | 24/12/2026 | A triagem do pedido de pagamento fora do padrão | [prompt.md](2026-12-24_edicao-10/prompt.md) |
 | #11 | 31/12/2026 | O mapa de habilidades de IA do time e o destino das horas liberadas | [prompt.md](2026-12-31_edicao-11/prompt.md) |
+| #14 | 21/01/2027 | A IA fechou o balanço. Quem fechou a IA? | [prompt.md](2027-01-21_edicao-14/prompt.md) |
 
 ## Como usar um prompt
 
